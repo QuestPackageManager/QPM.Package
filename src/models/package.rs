@@ -85,7 +85,7 @@ impl QmodConfig {
 pub struct DependencyId(pub String);
 
 /// Dependency ID -> Dependency
-pub type DependencyMap = std::collections::HashMap<DependencyId, PackageDependency>;
+pub type DependencyMap = std::collections::BTreeMap<DependencyId, PackageDependency>;
 
 // qpm.json
 #[derive(Serialize, Deserialize, JsonSchema, Clone, Debug, PartialEq, Eq)]

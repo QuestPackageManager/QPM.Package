@@ -1,7 +1,7 @@
 use schemars::JsonSchema;
 use semver::Version;
 use serde::{Deserialize, Serialize};
-use std::{collections::HashMap, path::PathBuf};
+use std::{collections::BTreeMap, path::PathBuf};
 
 use super::package::{DependencyId, EnvironmentMap, PackageConfig};
 
@@ -19,7 +19,7 @@ pub struct SharedPackageConfig {
 
     /// Restored dependencies
     #[schemars(description = "Restored dependencies")]
-    pub restored_dependencies: HashMap<DependencyId, SharedDependencyInfo>,
+    pub restored_dependencies: BTreeMap<DependencyId, SharedDependencyInfo>,
 
     /// Restored environment variables
     #[schemars(description = "Restored environment variables")]

@@ -8,7 +8,7 @@ use serde::{Deserialize, Serialize};
 use super::version_req::make_version_req_schema;
 
 pub type WorkspaceScript = Vec<String>;
-pub type EnvironmentMap = std::collections::HashMap<String, String>;
+pub type EnvironmentMap = std::collections::BTreeMap<String, String>;
 
 /// qpm.json::workspace
 #[derive(Serialize, Deserialize, JsonSchema, Clone, Debug, PartialEq, Eq, Default)]
